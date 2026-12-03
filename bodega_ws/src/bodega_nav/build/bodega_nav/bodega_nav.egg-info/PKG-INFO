@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: bodega_nav
+Version: 0.1.0
+Summary: Navegacion autonoma de robot movil en bodega con ROS 2 Lyrical
+Maintainer: equipo_robotica
+Maintainer-email: equipo@unal.edu.co
+License: Apache-2.0
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

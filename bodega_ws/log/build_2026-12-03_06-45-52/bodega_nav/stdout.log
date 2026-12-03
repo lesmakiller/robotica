@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing bodega_nav.egg-info/PKG-INFO
+writing dependency_links to bodega_nav.egg-info/dependency_links.txt
+writing entry points to bodega_nav.egg-info/entry_points.txt
+writing requirements to bodega_nav.egg-info/requires.txt
+writing top-level names to bodega_nav.egg-info/top_level.txt
+reading manifest file 'bodega_nav.egg-info/SOURCES.txt'
+writing manifest file 'bodega_nav.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/lib/python3.14/site-packages/bodega-nav.egg-link (link to .)
+Installing mission_manager script to /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/lib/bodega_nav
+
+Installed /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav
+running symlink_data
+symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/launch/bodega_ampliada_mapa.launch.py -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/launch
+symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/maps/bodega_ampliada.pgm -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/maps
+symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/maps/bodega_ampliada.yaml -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/maps

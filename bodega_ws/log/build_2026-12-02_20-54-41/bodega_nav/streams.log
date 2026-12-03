@@ -1,0 +1,23 @@
+[1.840s] Invoking command in '/home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/build --no-deps symlink_data
+[2.167s] /usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[2.167s]   warnings.warn(msg)
+[2.381s] running develop
+[2.684s] running egg_info
+[2.714s] writing bodega_nav.egg-info/PKG-INFO
+[2.715s] writing dependency_links to bodega_nav.egg-info/dependency_links.txt
+[2.715s] writing entry points to bodega_nav.egg-info/entry_points.txt
+[2.715s] writing requirements to bodega_nav.egg-info/requires.txt
+[2.716s] writing top-level names to bodega_nav.egg-info/top_level.txt
+[2.777s] reading manifest file 'bodega_nav.egg-info/SOURCES.txt'
+[2.780s] writing manifest file 'bodega_nav.egg-info/SOURCES.txt'
+[2.810s] running build_ext
+[2.810s] Creating /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/lib/python3.14/site-packages/bodega-nav.egg-link (link to .)
+[2.811s] Installing mission_manager script to /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/lib/bodega_nav
+[2.811s] 
+[2.811s] Installed /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav
+[2.811s] running symlink_data
+[2.812s] symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/launch/bodega_propia.launch.py -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/launch
+[2.812s] symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/launch/bodega_oficial.launch.py -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/launch
+[2.813s] creating /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/worlds
+[2.813s] symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/worlds/bodega_propia.sdf -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/worlds
+[2.874s] Invoked command in '/home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/build --no-deps symlink_data

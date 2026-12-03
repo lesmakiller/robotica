@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+bodega_nav/__init__.py
+bodega_nav/py.typed
+bodega_nav.egg-info/PKG-INFO
+bodega_nav.egg-info/SOURCES.txt
+bodega_nav.egg-info/dependency_links.txt
+bodega_nav.egg-info/entry_points.txt
+bodega_nav.egg-info/requires.txt
+bodega_nav.egg-info/top_level.txt
+bodega_nav.egg-info/zip-safe
+launch/bodega_propia.launch.py
+maps/mapa_bodega.pgm
+maps/mapa_bodega.yaml
+resource/bodega_nav

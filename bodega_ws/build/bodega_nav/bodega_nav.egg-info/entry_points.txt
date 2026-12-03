@@ -1,0 +1,2 @@
+[console_scripts]
+mission_manager = bodega_nav.mission_manager:main

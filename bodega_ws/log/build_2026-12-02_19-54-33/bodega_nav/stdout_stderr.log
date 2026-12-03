@@ -1,0 +1,28 @@
+/usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running develop
+running egg_info
+creating bodega_nav.egg-info
+writing bodega_nav.egg-info/PKG-INFO
+writing dependency_links to bodega_nav.egg-info/dependency_links.txt
+writing entry points to bodega_nav.egg-info/entry_points.txt
+writing requirements to bodega_nav.egg-info/requires.txt
+writing top-level names to bodega_nav.egg-info/top_level.txt
+writing manifest file 'bodega_nav.egg-info/SOURCES.txt'
+reading manifest file 'bodega_nav.egg-info/SOURCES.txt'
+writing manifest file 'bodega_nav.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/lib/python3.14/site-packages/bodega-nav.egg-link (link to .)
+Installing mission_manager script to /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/lib/bodega_nav
+
+Installed /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav
+running symlink_data
+creating /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/ament_index/resource_index/packages
+symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/resource/bodega_nav -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/ament_index/resource_index/packages
+symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/package.xml -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav
+creating /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/launch
+creating /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/config
+creating /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/maps
+symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/maps/mapa_bodega.yaml -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/maps
+symbolically linking /home/lesmakiller-u/robotica/bodega_ws/build/bodega_nav/maps/mapa_bodega.pgm -> /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/maps
+creating /home/lesmakiller-u/robotica/bodega_ws/install/bodega_nav/share/bodega_nav/rviz
